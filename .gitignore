@@ -1,0 +1,26 @@
+# Python虚拟环境
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE配置
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 大文件 - 视频和压缩包（超过GitHub 100MB限制）
+*.mp4
+*.rar
+*.zip
+*.exe
+
+# Git文件
+.git/

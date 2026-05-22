@@ -1,0 +1,113 @@
+python开发环境搭建：Anaconda/Python官网安装、常用IDE介绍（PyCharm, VS Code, Jupyter Notebook）、运行第一个Py
+... thon程序。
+**Python 开发环境搭建**
+
+随着 Python 的广泛使用，开发人员需要一个良好的开发环境来有效地编写和调试代码。在本文中，我们将介绍如何搭建一个
+Python 开发环境，包括 Anaconda、Python 官方安装和常用 IDE 的介绍，以及如何运行第一个 Python program。
+
+**1. 安装 Anaconda**
+
+Anaconda 是一种包含多种语言的分布式包管理器，包括 Python，R，Julia 等。它提供了一个全面的开发环境，包括编程语言，
+IDE，数据库等。
+
+步骤 1：下载和安装 Anaconda
+```bash
+# 下载 Anaconda 的 installer
+https://www.anaconda.com/distribution/Anaconda3-2022.07-Windows-x86_64.exe
+
+# 安装 Anaconda
+ ./Anaconda3-2022.07-Windows-x86_64.exe
+```
+步骤 2：运行 Anaconda Command Prompt
+```bash
+# 运行 Anaconda Command Prompt
+conda activate
+
+# 확인 Anaconda 的版本信息
+conda info --all
+```
+
+**2. 安装 Python 官方安装**
+
+Python 官方的安装方式是使用 pip。pip 是一种包管理器，用于安装和管理 Python packages。
+
+步骤 1：下载和安装 Python
+```bash
+# 下载 Python 的 installation file
+https://www.python.org/downloads/
+
+# 安装 Python
+ installation file
+```
+步骤 2：运行 pip
+```bash
+# 运行 pip
+python -m pip install --upgrade pip
+```
+
+**3. introduction to common IDEs**
+
+在本节中，我们将介绍常用的 Python IDE，包括 PyCharm，VS Code 和 Jupyter Notebook。
+
+### 3.1 PyCharm
+
+PyCharm 是一种集成的IDE，它提供了一个完整的开发环境，包括编程语言，数据库等。
+
+*   安装方法：使用 pip 安装
+    ```bash
+pip install pycharm-community
+```
+*   功能介绍：
+    *   项目管理：支持多个项目管理
+    *   编码提示：提供实时编写提示
+    *   调试：支持线上调试和本地调试
+
+### 3.2 VS Code
+
+VS Code 是一种轻量的 IDE，它是一个非常灵活的开发工具。
+
+*   安装方法：直接安装
+    ```bash
+pip install python
+```
+*   功能介绍：
+    *   代码编辑：支持多种编码格式
+    *   调试：支持线上调试和本地调试
+    *   扫描：扫描项目并提示代码问题
+
+### 3.3 Jupyter Notebook
+
+Jupyter Notebook 是一种 web Based 的开发工具，它是用于交互性地开发 Python 项目的。
+
+*   安装方法：直接安装
+    ```bash
+pip install jupyter
+```
+*   功能介绍：
+    *   代码编辑：支持多种编码格式
+    *   调试：支持线上调试和本地调试
+
+**4. 运行第一个 Python program**
+
+在本节中，我们将介绍如何运行第一个 Python program。
+
+步骤 1：新建一个 Python文件
+```bash
+# 新建一个 Python文件
+touch hello.py
+```
+步骤 2：写入 Python 代码
+```python
+print("Hello, World!")
+```
+
+步骤 3：运行 Python程序
+```bash
+# 运行 Python program
+python hello.py
+```
+
+**5. 结论**
+
+在本文中，我们展示了如何搭建一个 Python 开发环境，包括 Anaconda、Python 官方安装和常用 IDE 的介绍，以及如何运行第一
+个 Python program。我们希望通过这个教程，您可以获得建立一个良好的开发环境的基础知识。

@@ -1,0 +1,25 @@
+Python语言简介：历史、
+Python是一种high-level编程语言，创始人Guido van Rossum于1991年开始开发。它最初被设计为一种易于用途的语言，尤其适合于
+学生和初学者。
+
+**Python的历史**
+
+*   **1991年**: Guido van Rossum开始开发Python，最初称为ABACUS。
+*   **1995年**: Python改名为Python，并在1994年的PyCon会议上发布了第一个版本。
+*   **2000年**: Python 2.0版本发布，带有广泛的语言新特性。
+*   **2008年**: Python 3.0版本发布，主要是为了更好地兼容python2.x的用户。
+
+**Python的特色**
+
+1.  **易读性**：Python语法清晰、简洁，是一种“人性化”的编程语言，使用者可以快速入手。
+2.  **高级类型系统**：Python支持多种数据类型，如整数、 floats、strings 等，并且提供了多重继承和函数的概念。
+3.  **丰富的库和工具**：Python的标准库（standard library）非常庞大，涵盖了广泛的领域，如文件处理、网络通信、图像处理
+等。同时，还有许多第三方库和工具可以扩展其功能。
+
+**Python在实践中的应用**
+
+1.  **web开发**: Django 和 Flask 等框架使用Python作为主要编程语言。
+2.  **数据分析和机器学习：** NumPy、Pandas、TensorFlow等库提供了强大的数据处理和模型训练能力。
+3.  **自动化测试：** Pytest 和 Unittest 等测试框架可以帮助开发者写更多的自动化测试。
+
+总之，Python是一种非常适合于多种应用场景的语言，尤其是对于快速 prototyping 和开发。

@@ -1,0 +1,126 @@
+在GitHub上，有许多优质的Python学习资源和视频教程，以下是一些推荐的项目和资源：
+
+### **1. `Learn_Python` 项目**
+- **项目地址**：[https://github.com/zhyoulove/Learn_Python](https://github.com/zhyoulove/Learn_Python)
+- **项目简介**：该项目搜集了自学Python的视频教程和讲义集合，从零基础到深度学习，总共包含30章节。其中包括Python基础中的飞机大战项目、WSGI项目、Flask新经资讯项目以及Django的电商项目等[1]。
+
+### **2. `Python-100-Days` 项目**
+- **项目地址**：[https://github.com/geekcomputers/MyPythonExamples](https://github.com/geekcomputers/MyPythonExamples)
+- **项目简介**：这是一个中文版Python学习项目，名叫“Python 100天从新手到大师”。作者以100天为周期，把Python从入门到进阶的知识点分门别类，做成教程形式。该项目不仅包含Python语法，还有爬虫、数据分析、机器学习、数据库、软件测试、web开发等各种应用层知识[5]。
+
+### **3. `awesome-python` 项目**
+- **项目地址**：[https://github.com/vinta/awesome-python](https://github.com/vinta/awesome-python)
+- **项目简介**：这是一个全面且庞大的Python框架、库、工具和其他便捷资源的集合。该项目针对个别项目或主题列出了90多种不同的类别，包括管理面板、数据验证、计算机视觉、算法和设计模式等等。此外，该项目还提供了教材、博客、播客和网上教学的链接，这些资料让每个人都能更有效地学习Python[6]。
+
+### **4. `tensorflow` 项目**
+- **项目地址**：[https://github.com/tensorflow/tensorflow](https://github.com/tensorflow/tensorflow)
+- **项目简介**：该项目用于Google产品TensorFlow，该产品在机器学习领域获得了巨大的成功。该项目假定你已经对Python的核心概念有所了解，并掌握机器学习的入门知识。该项目涵盖了TensorFlow for Python机器学习的各个方面，包括入门介绍、安装软件和其他所有有价值的资源，这些资源包括官方教程、博客、视频等等，可帮助你充分利用TensorFlow进行所有机器学习项目[6]。
+
+### **5. `Project-Based Learning` 项目**
+- **项目地址**：[https://github.com/tuvtran/project-based-learning#python](https://github.com/tuvtran/project-based-learning#python)
+- **项目简介**：该项目包含了各种编程语言的教程，特别侧重于实战项目。在访问仓库时，你会发现20多种编程语言的清单，我们将只专注于Python部分，但随时可以查阅其他编程语言的模块。仓库包含的Python项目非常丰富，从网页爬虫、机器自动化、网页开发到机器学习。我们建议你阅读整个Python部分，以更深入地了解这些项目，获得实战领域的指导[6]。
+
+### **6. 视频教程推荐**
+- **视频标题**：《挑战用Github学习Python，100天从入门到进阶（搭配Python视频教学），通俗易懂，不怕学不会！》
+- **视频链接**：[https://www.bilibili.com/video/BV1eS5NzsENs/](https://www.bilibili.com/video/BV1eS5NzsENs/)
+- **视频简介**：该视频教程挑战用Github学习Python，100天从入门到进阶，搭配Python视频教学，通俗易懂，不怕学不会！视频中提到100天Python配套资料和Python视频教程已打包好，可以通过留言获取[2]。
+
+### **7. 其他优质资源**
+- **资源标题**：《GitHub上超强Python零基础入门学习资源，让你事半功倍！》
+- **资源链接**：[https://blog.csdn.net/m0_57081622/article/details/127047752](https://blog.csdn.net/m0_57081622/article/details/127047752)
+- **资源简介**：该文章介绍了25个最佳GitHub代码库以及相关优质Python原创博文及相关资源等，适合初学者和希望提高技术水平的开发人员[12]。
+
+希望这些推荐能帮助你找到合适的Python学习资源和视频教程！如果你有任何其他问题，请随时提问。
+
+参考资料：
+[1] https://github.com/zhyoulove/Learn_Python
+[2] https://www.bilibili.com/video/BV1eS5NzsENs/
+[3] https://zhuanlan.zhihu.com/p/398804357
+[4] https://m.bilibili.com/video/BV1eS5NzsENs
+[5] https://www.zhihu.com/question/20806652/answer/2302423462
+[6] https://zhuanlan.zhihu.com/p/641149295
+[7] https://m.bilibili.com/video/BV1Jt4y1Z7nW
+[8] https://m.bilibili.com/video/BV17T41177zF
+[9] https://haokan.baidu.com/v?vid=9731009216947051212
+[10] https://haokan.baidu.com/v?vid=12899664610345697552
+[11] https://m.youku.com/video/id_XNTkwNzY1MTM1Mg==?source=
+[12] https://blog.csdn.net/m0_57081622/article/details/127047752
+[13] https://developer.aliyun.com/article/1593675
+[14] https://juejin.cn/post/6844903480256118791
+
+
+
+
+
+
+
+
+
+
+在B站（哔哩哔唎）上，有许多优质的Python学习视频教程，以下是一些推荐的视频和资源：
+
+### **1. 【Python教程】目前B站最适合新手的Python零基础全套教程**
+- **视频标题**：【Python教程】目前B站最适合新手的Python零基础全套教程，2025最新版，从入门到实战，全程通俗易懂，小白一周就能上手！少走99%的弯路！
+- **视频链接**：[https://www.bilibili.com/video/BV1jRG9zbE6h/](https://www.bilibili.com/video/BV1jRG9zbE6h/)
+- **视频简介**：这套视频教程共计200集，从入门到实战，全程通俗易懂，适合零基础小白学习。包括Python基础、软件安装、实战项目等内容[1]。
+
+### **2. 【Python教程】《零基础入门学习Python》（小甲鱼）**
+- **视频标题**：【Python教程】《零基础入门学习Python》（小甲鱼）
+- **视频链接**：[https://www.bilibili.com/video/av4050443](https://www.bilibili.com/video/av4050443)
+- **视频简介**：这是B站上播放量和收藏量最高的Python教程之一，经典程度很高，很多人都是看小甲鱼的视频入门Python的[2]。
+
+### **3. 【全436集】目前B站最全最细的Python零基础全套教程**
+- **视频标题**：【全436集】目前B站最全最细的Python零基础全套教程，2025最新版，包含所有干货！七天就能从小白到大神！少走99%的弯路！
+- **视频链接**：[https://www.bilibili.com/video/BV14pTNztEC2/](https://www.bilibili.com/video/BV14pTNztEC2/)
+- **视频简介**：这套视频教程共计436集，内容详尽，适合零基础小白学习。包括Python基础、安装配置、实战项目等内容[3]。
+
+### **4. Python全套视频教程（700集）**
+- **视频标题**：Python全套视频教程（700集）
+- **视频链接**：[https://www.bilibili.com/video/av90775300](https://www.bilibili.com/video/av90775300)
+- **视频简介**：这是千锋教育Python人工智能学院推出的“Python全栈+人工智能”学习视频。你可以从零开始，一步步掌握Python开发的各项相关技能，最终达到企业的技能要求[2]。
+
+### **5. 【Python网络爬虫与信息提取】**
+- **视频标题**：【Python网络爬虫与信息提取】
+- **视频链接**：[https://www.bilibili.com/video/av52080698](https://www.bilibili.com/video/av52080698)
+- **视频简介**：这是小甲鱼新录制的视频，评价也不错，适合想学习Python爬虫技术的同学[2]。
+
+### **6. 【全200集】目前B站最完整的Python教程**
+- **视频标题**：【全200集】目前B站最完整的Python教程，7天零基础入门Python，动画讲解学习，通俗易懂！
+- **视频链接**：[https://m.bilibili.com/video/BV1VF4m1u7AY](https://m.bilibili.com/video/BV1VF4m1u7AY)
+- **视频简介**：本套教程是由Python和漫画相结合起来进行讲解的一套教程，适合零基础小白学习。图文结合更加方便记忆[8]。
+
+### **7. 【Python教程】最新Python入门零基础教程**
+- **视频标题**：【Python教程】最新Python入门零基础教程，快速入门，通俗易懂！Python教程合集
+- **视频链接**：[https://m.bilibili.com/video/BV1XK42147Et](https://m.bilibili.com/video/BV1XK42147Et)
+- **视频简介**：这是一套最新的Python入门零基础教程，适合快速入门，全程通俗易懂[5]。
+
+### **8. Python视频教程（全38集）**
+- **视频标题**：Python视频教程（全38集）
+- **视频链接**：[https://m.bilibili.com/video/BV1ft4y1X7Kk](https://m.bilibili.com/video/BV1ft4y1X7Kk)
+- **视频简介**：这是一套Python视频教程，共计38集，适合零基础入门学习[6]。
+
+### **9. 【B站最全python教程】专为新手小白打造**
+- **视频标题**：【B站最全python教程】专为新手小白打造_全套Python教程_零基础小白必备
+- **视频链接**：[https://m.bilibili.com/video/BV1WY4y1f7KF](https://m.bilibili.com/video/BV1WY4y1f7KF)
+- **视频简介**：这是一套专为新手小白打造的Python教程，适合零基础小白学习[7]。
+
+### **10. 【千锋教育】新版Python全套700集**
+- **视频标题**：【千锋教育】新版Python全套700集_0基础学Python，一套全搞定！真正适合零基础小白学习的教程！
+- **视频链接**：[https://www.bilibili.com/video/av90775300](https://www.bilibili.com/video/av90775300)
+- **视频简介**：这是千锋教育推出的新版Python全套700集教程，适合零基础小白学习，内容包含了Python基础、爬虫、数据分析、Flask、Django等Python必备技能[9]。
+
+希望这些推荐能帮助你找到合适的Python学习视频教程！如果你有任何其他问题，请随时提问。
+
+参考资料：
+[1] https://www.bilibili.com/video/BV1jRG9zbE6h/
+[2] https://zhuanlan.zhihu.com/p/347481398
+[3] https://www.bilibili.com/video/BV14pTNztEC2/
+[4] https://www.zhihu.com/question/451501691/answer/1802760288
+[5] https://m.bilibili.com/video/BV1XK42147Et
+[6] https://m.bilibili.com/video/BV1ft4y1X7Kk
+[7] https://m.bilibili.com/video/BV1WY4y1f7KF
+[8] https://m.bilibili.com/video/BV1VF4m1u7AY
+[9] https://www.zhihu.com/question/28479292/answer/1215650464
+[10] https://space.bilibili.com/3546382086441465
+[11] https://blog.csdn.net/m0_46521785/article/details/116115002
+[12] https://www.zhihu.com/question/565168885

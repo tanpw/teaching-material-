@@ -1,0 +1,96 @@
+# 上传 GitHub 过程记录
+
+## 日期
+2026年5月22日
+
+## 目录结构
+```
+教材/
+├── photoshop+sai/          # Photoshop和SAI相关教学资料
+│   ├── 第6章涂鸦风格插画教学视频/
+│   ├── 教材ppt.zip
+│   ├── 第10章平涂风格插画教学视频.rar
+│   ├── 第11章动态插画教学视频.rar
+│   ├── 第6章涂鸦风格插画教学视频.rar
+│   ├── 第7章 拼贴风格插画教学视频.rar
+│   ├── 第7章拼贴风格插画教学视频.rar
+│   ├── 第8章水彩风格插画教程教学视频.rar
+│   └── 第9章厚涂风格教学视频.rar
+├── python/                 # Python学习资料
+│   ├── 1-20天/            # Python学习项目
+│   ├── 0622Python语言简介：历史.txt
+│   ├── 0623Python语言特点.txt
+│   └── 0706python开发环境搭建.txt
+└── PDF文件转换为教案视频.txt
+```
+
+## 实际上传步骤
+
+### 1. 初始化 Git 仓库
+```bash
+cd /media/tpw/E1/教材
+git init
+```
+
+### 2. 创建 .gitignore 文件
+排除大文件（视频、压缩包等超过GitHub 100MB限制的文件）和不必要的文件：
+```bash
+# Python虚拟环境
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE配置
+.idea/
+.vscode/
+
+# 大文件（超过GitHub限制）
+*.mp4
+*.rar
+*.zip
+*.exe
+```
+
+### 3. 配置 Git 用户信息
+```bash
+git config user.name "User"
+git config user.email "user@example.com"
+```
+
+### 4. 添加远程仓库
+```bash
+git remote add origin https://github.com/tanpw/teaching-material-.git
+git branch -M main
+```
+
+### 5. 推送代码
+```bash
+git add .
+git commit -m "Initial commit: 添加教材资料"
+git push -u origin main
+```
+
+## 远程仓库信息
+- 仓库地址：https://github.com/tanpw/teaching-material-.git
+- 分支：main
+
+## 注意事项
+
+1. **大文件处理**：目录中包含视频文件（.mp4）和压缩包（.zip, .rar），已通过 .gitignore 排除
+   - 如果需要上传大文件，需使用 Git LFS
+   - 安装 Git LFS: `git lfs install`
+   - 追踪大文件: `git lfs track "*.mp4" "*.rar" "*.zip"`
+
+2. **敏感信息检查**：确保目录中不包含密码、密钥等敏感信息
+
+3. **网络问题**：如果推送失败，检查网络连接或尝试使用 SSH 方式
+
+## 完成状态
+☐ 初始化仓库 ✓
+☐ 创建 .gitignore ✓
+☐ 配置用户信息 ✓
+☐ 添加远程仓库 ✓
+☐ 添加文件并提交
+☐ 推送代码
